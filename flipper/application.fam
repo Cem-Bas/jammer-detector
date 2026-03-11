@@ -1,0 +1,13 @@
+App(
+    appid="jammer_detector",
+    name="Jammer Detector",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="jammer_detector_app",
+    stack_size=8 * 1024,
+    fap_category="Sub-GHz",
+    fap_icon="images/jammer_10px.png",
+    fap_icon_assets="images",
+    fap_author="cembas",
+    fap_version="1.1",
+    fap_description="Dual-band RF jammer detector for Sub-GHz and 2.4GHz WiFi",
+)

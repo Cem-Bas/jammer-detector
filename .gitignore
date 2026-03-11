@@ -1,0 +1,37 @@
+# === Flipper Zero ===
+flipper/dist/
+flipper/*.fap
+flipper/*.elf
+flipper/*.map
+
+# === Flutter / Dart ===
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/.pub-cache/
+mobile/.pub/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+mobile/ios/Flutter/.last_build_id
+
+# === IDE ===
+.vscode/
+.claude/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
+firebase-debug.log
